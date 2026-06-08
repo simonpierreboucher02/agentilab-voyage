@@ -1,0 +1,30 @@
+{
+  "id": "voyage",
+  "name": "Voyage AI",
+  "description": "Voyage AI's API for state-of-the-art text embeddings, reranking, contextualized chunk embeddings, and multimodal (text+image) embeddings — the embedding provider recommended by Anthropic for retrieval and RAG. Supports configurable dimensions (Matryoshka), quantized dtypes, and domain models (code, finance, law).",
+  "website": "https://www.voyageai.com",
+  "docsUrl": "https://docs.voyageai.com",
+  "categories": ["Embeddings", "Reranking"],
+  "tags": ["embeddings", "rerank", "retrieval", "rag", "semantic-search", "multimodal", "voyage", "anthropic", "agents"],
+  "auth": "Bearer token (Authorization header). API keys are prefixed 'pa-'. Get one at https://dashboard.voyageai.com.",
+  "pricing": "Usage-based, billed per token by model (e.g. voyage-4-lite $0.02/M, voyage-4-large $0.12/M, rerank-2.5 $0.05/M); ~200M free tokens for current models; Batch API ~33% cheaper.",
+  "docs": { "api": true, "mcp": true, "skill": true },
+  "mcpTools": [
+    "voyage_embed",
+    "voyage_rerank",
+    "voyage_contextualized_embed",
+    "voyage_multimodal_embed",
+    "voyage_request"
+  ],
+  "envVars": ["VOYAGE_API_KEY"],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-embeddings.md",
+    "api-docs/02-api-reference/02-rerank.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/voyage",
+  "logo": "/logos/providers/voyage.png"
+}

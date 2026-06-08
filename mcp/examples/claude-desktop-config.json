@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "voyage": {
+      "command": "node",
+      "args": ["/absolute/path/to/voyage-mcp.mjs"],
+      "env": {
+        "VOYAGE_API_KEY": "pa-your-key",
+        "VOYAGE_API_BASE_URL": "https://api.voyageai.com/v1",
+        "VOYAGE_TIMEOUT_MS": "60000",
+        "VOYAGE_MAX_RETRIES": "3",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}
